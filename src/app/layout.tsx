@@ -16,14 +16,53 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const SITE = "https://www.otavioramalho.dev";
+const SEO_DESCRIPTION =
+  "Portfólio de Otavio Ramalho, desenvolvedor front-end em Londrina (PR). Sites, sistemas web e interfaces com React, Next.js e Node.js, do backend ao design. Aberto a projetos e freelas.";
+
+// Dados estruturados: dizem ao Google quem é a pessoa por trás do site
+const personJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: profile.name,
+  alternateName: "Otavio Marcondes Ramalho",
+  url: SITE,
+  image: `${SITE}/penguin.png`,
+  jobTitle: "Desenvolvedor Front-end",
+  description: SEO_DESCRIPTION,
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Londrina",
+    addressRegion: "PR",
+    addressCountry: "BR",
+  },
+  alumniOf: { "@type": "CollegeOrUniversity", name: "Instituto Federal do Paraná (IFPR)" },
+  knowsAbout: ["React", "Next.js", "TypeScript", "Node.js", "MongoDB", "UI Design", "Acessibilidade"],
+  sameAs: [profile.links.github, profile.links.linkedin, profile.links.instagram].filter(Boolean),
+};
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.otavioramalho.dev"),
   alternates: { canonical: "/" },
-  title: `${profile.name}, Portfólio`,
-  description: profile.tagline.pt,
+  title: `${profile.name} | Desenvolvedor Front-end & Design`,
+  description: SEO_DESCRIPTION,
+  keywords: [
+    "Otavio Ramalho",
+    "Otavio Marcondes Ramalho",
+    "desenvolvedor front-end",
+    "desenvolvedor web Londrina",
+    "portfólio",
+    "React",
+    "Next.js",
+    "Node.js",
+    "freelancer",
+    "IFPR",
+  ],
+  authors: [{ name: profile.name, url: "https://www.otavioramalho.dev" }],
+  creator: profile.name,
   openGraph: {
-    title: `${profile.name}, Portfólio`,
-    description: profile.tagline.pt,
+    title: `${profile.name} | Desenvolvedor Front-end & Design`,
+    description: SEO_DESCRIPTION,
     type: "website",
     url: "/",
     siteName: profile.name,
@@ -44,6 +83,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+        />
         <LanguageProvider>
           <StarfieldBackground />
           <div className="noise-overlay" />
