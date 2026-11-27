@@ -18,7 +18,7 @@ const geistMono = Geist_Mono({
 
 const SITE = "https://www.otavioramalho.dev";
 const SEO_DESCRIPTION =
-  "Portfólio de Otavio Ramalho, desenvolvedor front-end em Londrina (PR). Sites, sistemas web e interfaces com React, Next.js e Node.js, do backend ao design. Aberto a projetos e freelas.";
+  "Portfólio de Otavio Ramalho, desenvolvedor full stack com foco em front-end, em Londrina (PR). Sites, sistemas web e interfaces com React, Next.js e Node.js, do backend ao design. Aberto a projetos e freelas.";
 
 // Dados estruturados: dizem ao Google quem é a pessoa por trás do site
 const personJsonLd = {
@@ -28,7 +28,7 @@ const personJsonLd = {
   alternateName: "Otavio Marcondes Ramalho",
   url: SITE,
   image: `${SITE}/penguin.png`,
-  jobTitle: "Desenvolvedor Front-end",
+  jobTitle: "Desenvolvedor Full Stack",
   description: SEO_DESCRIPTION,
   address: {
     "@type": "PostalAddress",
@@ -44,11 +44,12 @@ const personJsonLd = {
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.otavioramalho.dev"),
   alternates: { canonical: "/" },
-  title: `${profile.name} | Desenvolvedor Front-end & Design`,
+  title: `${profile.name} | Desenvolvedor Full Stack · Front-end & Design`,
   description: SEO_DESCRIPTION,
   keywords: [
     "Otavio Ramalho",
     "Otavio Marcondes Ramalho",
+    "desenvolvedor full stack",
     "desenvolvedor front-end",
     "desenvolvedor web Londrina",
     "portfólio",
@@ -61,7 +62,7 @@ export const metadata: Metadata = {
   authors: [{ name: profile.name, url: "https://www.otavioramalho.dev" }],
   creator: profile.name,
   openGraph: {
-    title: `${profile.name} | Desenvolvedor Front-end & Design`,
+    title: `${profile.name} | Desenvolvedor Full Stack · Front-end & Design`,
     description: SEO_DESCRIPTION,
     type: "website",
     url: "/",
