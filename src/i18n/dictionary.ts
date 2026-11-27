@@ -31,6 +31,7 @@ export const dictionary: Record<Lang, Dict> = {
       ctaProjects: "Ver projetos",
       ctaContact: "Entrar em contato",
       cv: "Meu currículo",
+      cvAts: "Versão ATS",
       scroll: "Role para explorar",
     },
     about: {
@@ -92,6 +93,7 @@ export const dictionary: Record<Lang, Dict> = {
       ctaProjects: "View projects",
       ctaContact: "Get in touch",
       cv: "My resume",
+      cvAts: "ATS version",
       scroll: "Scroll to explore",
     },
     about: {

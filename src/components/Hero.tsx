@@ -66,6 +66,17 @@ export function Hero() {
             <DownloadIcon />
             {t.hero.cv}
           </a>
+          <a
+            href={lang === "en" ? "/Otavio-Ramalho-CV-ATS-EN.pdf" : "/Otavio-Ramalho-CV-ATS-PT.pdf"}
+            download
+            target="_blank"
+            rel="noopener noreferrer"
+            title="Currículo em coluna única, otimizado para filtros automáticos (ATS)"
+            className="btn btn-ghost"
+          >
+            <DownloadIcon />
+            {t.hero.cvAts}
+          </a>
         </div>
       </div>
 
