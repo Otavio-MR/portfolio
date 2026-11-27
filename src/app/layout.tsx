@@ -17,6 +17,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.otavioramalho.dev"),
+  alternates: { canonical: "/" },
   title: `${profile.name}, Portfólio`,
   description: profile.tagline.pt,
   openGraph: {
