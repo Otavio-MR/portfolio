@@ -25,7 +25,11 @@ export const metadata: Metadata = {
     title: `${profile.name}, Portfólio`,
     description: profile.tagline.pt,
     type: "website",
+    url: "/",
+    siteName: profile.name,
+    locale: "pt_BR",
   },
+  twitter: { card: "summary_large_image" },
   icons: {
     icon: [{ url: "/penguin.png", type: "image/png" }],
     shortcut: [{ url: "/penguin.png", type: "image/png" }],
