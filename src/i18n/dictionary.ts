@@ -77,6 +77,8 @@ export const dictionary: Record<Lang, Dict> = {
     footer: {
       builtWith: "Feito com Next.js e muito café",
       rights: "Todos os direitos reservados.",
+      visitors: "visitantes",
+      visitorsHint: "Pessoas que já visitaram o site, atualizado ao vivo",
     },
   },
   en: {
@@ -139,6 +141,8 @@ export const dictionary: Record<Lang, Dict> = {
     footer: {
       builtWith: "Built with Next.js and lots of coffee",
       rights: "All rights reserved.",
+      visitors: "visitors",
+      visitorsHint: "People who have visited the site, updated live",
     },
   },
 };
