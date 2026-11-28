@@ -156,16 +156,19 @@ function FlipDigit({ d }: { d: string }) {
 }
 
 const FLIP_CSS = `
-.fd{position:relative;display:inline-block;width:15px;height:22px;perspective:120px;
-  font-family:var(--font-mono),ui-monospace,monospace;font-size:13px;font-weight:600;color:#e6e9f2;}
-.fd::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:rgba(0,0,0,.65);z-index:4;}
+.fd{position:relative;display:inline-block;width:19px;height:28px;perspective:160px;
+  font-family:var(--font-mono),ui-monospace,monospace;font-size:17px;font-weight:600;color:#f1f3f9;
+  font-variant-numeric:tabular-nums;text-shadow:0 1px 2px rgba(0,0,0,.6);}
+.fd::after{content:"";position:absolute;left:1px;right:1px;top:50%;height:1px;margin-top:-.5px;
+  background:rgba(0,0,0,.35);box-shadow:0 1px 0 rgba(255,255,255,.04);z-index:4;pointer-events:none;}
 .fd-half{position:absolute;left:0;right:0;height:50%;overflow:hidden;text-align:center;
-  background:linear-gradient(180deg,#1c1f27,#121419);border:1px solid rgba(255,255,255,.08);}
-.fd-top{top:0;border-radius:4px 4px 0 0;border-bottom:none;}
-.fd-bottom{bottom:0;border-radius:0 0 4px 4px;border-top:none;
-  background:linear-gradient(180deg,#15171d,#0e1014);}
-.fd-in{display:block;height:22px;line-height:22px;}
-.fd-bottom .fd-in{margin-top:-11px;}
+  background:linear-gradient(180deg,#22252e,#1a1d24);border:1px solid rgba(255,255,255,.09);}
+.fd-top{top:0;border-radius:5px 5px 0 0;border-bottom:none;}
+.fd-bottom{bottom:0;border-radius:0 0 5px 5px;border-top:none;
+  background:linear-gradient(180deg,#1a1d24,#14161c);}
+.fd-in{display:block;height:28px;line-height:28px;}
+.fd-top .fd-in{margin-top:-1px;}
+.fd-bottom .fd-in{margin-top:-14px;}
 .fd-fold{transform-origin:bottom;z-index:3;animation:fd-fold .3s ease-in forwards;backface-visibility:hidden;}
 .fd-unfold{transform-origin:top;z-index:3;transform:rotateX(90deg);animation:fd-unfold .3s ease-out .3s forwards;backface-visibility:hidden;}
 @keyframes fd-fold{to{transform:rotateX(-90deg)}}
